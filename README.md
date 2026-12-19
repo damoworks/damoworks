@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <a href="https://damoworks.dev"><img alt="Website" src="https://aka.doubaocdn.com/s/E5tH2rhUJL" height="64"></a>
-  <a href="mailto:hi@damoworks.dev"><img alt="Email" src="https://aka.doubaocdn.com/s/rfUOHkVQYc" height="64"></a>
-  <img alt="Focus: developer tools" src="https://aka.doubaocdn.com/s/1xHfu3phS8" height="64">
-  <img alt="Mode: build in public" src="https://aka.doubaocdn.com/s/rlBDsUaU5z" height="64">
+  <a href="https://damoworks.dev"><img alt="Website" src="https://img.shields.io/badge/website-damoworks.dev-1B2A4A?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="mailto:hi@damoworks.dev"><img alt="Email" src="https://img.shields.io/badge/email-hi@damoworks.dev-1B2A4A?style=flat-square&logo=maildotru&logoColor=white"></a>
+  <img alt="Focus" src="https://img.shields.io/badge/focus-developer%20tools-4C6EF5?style=flat-square">
+  <img alt="Mode" src="https://img.shields.io/badge/mode-build%20in%20public-7C5CFF?style=flat-square">
 </p>
 
 ---
@@ -45,15 +45,22 @@
 
 ## 🧰 技术栈
 
-<p align="center">
-  <img alt="TypeScript React Next.js Go Python" src="https://aka.doubaocdn.com/s/ugzK7DpLz1" height="56"><br><img alt="Rust PostgreSQL Docker Linux" src="https://aka.doubaocdn.com/s/R5lvcTBED3" height="56">
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black">
+  <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white">
+  <img alt="Postgres" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
 </p>
 
 ## 📈 一些数字
 
 <p>
-  <img alt="GitHub stats" height="190" src="https://github-readme-stats.vercel.app/api?username=damoworks&show_icons=true&hide_border=true&theme=transparent&title_color=1B2A4A&icon_color=4C6EF5&text_color=666666">
-  <img alt="Top languages" height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=damoworks&layout=compact&hide_border=true&theme=transparent&title_color=1B2A4A&text_color=666666">
+  <img alt="GitHub stats" height="150" src="https://github-readme-stats.vercel.app/api?username=damoworks&show_icons=true&hide_border=true&theme=transparent&title_color=1B2A4A&icon_color=4C6EF5&text_color=666666">
+  <img alt="Top languages" height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=damoworks&layout=compact&hide_border=true&theme=transparent&title_color=1B2A4A&text_color=666666">
 </p>
 
 <!-- 上面两个图依赖 github-readme-stats 的公共实例，偶尔会挂。挂了就删掉这一节，不留破图。 -->
@@ -70,15 +77,15 @@
 如果某个工具替你省下了半小时，欢迎请我喝杯咖啡：
 
 <p align="center">
-  <a href="https://damoworks.dev/sponsor"><img alt="Buy me a coffee" src="https://aka.doubaocdn.com/s/cxBpFj6UBG" height="64"></a>
+  <a href="https://damoworks.dev/sponsor"><img alt="请我喝杯咖啡 Buy me a coffee" src="https://aka.doubaocdn.com/s/cxBpFj6UBG" height="64"></a>
 </p>
 
 ## 📮 找我
 
-<p align="center">
-  <a href="mailto:hi@damoworks.dev"><img alt="Email" src="https://aka.doubaocdn.com/s/rfUOHkVQYc" height="64"></a>
-  <a href="https://damoworks.dev"><img alt="Blog" src="https://aka.doubaocdn.com/s/tV6rhQ92Yt" height="64"></a>
-  <a href="https://x.com/damoworks"><img alt="X" src="https://aka.doubaocdn.com/s/Bn7dAMLRUn" height="64"></a>
+<p>
+  <a href="mailto:hi@damoworks.dev"><img alt="Email" src="https://img.shields.io/badge/-hi@damoworks.dev-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://damoworks.dev"><img alt="Blog" src="https://img.shields.io/badge/-Blog-1B2A4A?style=flat-square&logo=rss&logoColor=white"></a>
+  <a href="https://x.com/damoworks"><img alt="X" src="https://img.shields.io/badge/-@damoworks-000000?style=flat-square&logo=x&logoColor=white"></a>
 </p>
 
 <sub>Bug 报告和功能建议请直接开 issue，问题描述越具体，我回得越快。</sub>
@@ -87,9 +94,3 @@
   <br />
   <sub>© damoworks · 保持小，保持快。</sub>
 </div>
-
-
-
-
-
-
